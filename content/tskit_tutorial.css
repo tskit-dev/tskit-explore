@@ -1,0 +1,5 @@
+.rise-enabled .reveal .slides > section > section {
+    max-height: 90vh;
+    overflow-y: auto !important;
+    box-sizing: border-box;
+}
